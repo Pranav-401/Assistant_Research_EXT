@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Assistant</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div>
+          <h1>Research Assistant</h1>
+          <p class="subtitle">Summarize and save useful information</p>
+        </div>
+
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch color theme"
+        >
+          Dark mode
+        </button>
+      </header>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2>Webpage content</h2>
+        </div>
+
+        <p class="description">
+          Select text on a webpage and choose what you want the assistant to do.
+        </p>
+
+        <label for="operation">Choose operation</label>
+        <select id="operation" class="operation-select">
+          <option value="summarize">Summarize</option>
+          <option value="suggest">Suggest related topics</option>
+        </select>
+
+        <button id="summarizeBtn" class="primary-button" type="button">
+          <span id="summarizeBtnText">Summarize selection</span>
+        </button>
+
+        <div
+          id="loading"
+          class="loading hidden"
+          role="status"
+          aria-live="polite"
+        >
+          <span class="spinner"></span>
+          <span id="loadingMessage">Processing...</span>
+        </div>
+
+        <p
+          id="statusMessage"
+          class="status-message hidden"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2>Summary</h2>
+          <button id="copyBtn" class="text-button" type="button" disabled>
+            Copy
+          </button>
+        </div>
+
+        <div id="results" class="results">
+          <p class="placeholder">Your generated summary will appear here.</p>
+        </div>
+      </section>
+
+      <section class="section notes-section">
+        <div class="section-heading">
+          <h2>My Notes</h2>
+        </div>
+
+        <textarea
+          id="notes"
+          placeholder="Write your notes here..."
+          rows="6"
+        ></textarea>
+
+        <button id="saveNotesBtn" class="primary-button" type="button">
+          Save notes
+        </button>
+
+        <p id="notesStatus" class="notes-status" aria-live="polite"></p>
+      </section>
+
+      <footer class="footer">
+        <p>Research Assistant</p>
+      </footer>
+    </main>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>

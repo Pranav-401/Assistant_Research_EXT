@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Research Assistant",
+  "version": "1.2.0",
+  "description": "Summarize selected webpage content and save notes.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "sidePanel",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "host_permissions": ["<all_urls>", "http://localhost:8080/*"],
+  "action": {
+    "default_title": "Open Research Assistant"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
